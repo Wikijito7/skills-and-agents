@@ -5,7 +5,7 @@ description: Load when reviewing implementation quality after a feature or fix. 
 
 ## When to use me
 - After implementation is complete and you need to assess **code quality**.
-- When the GOAT Roaster 🐐 is invoked to review Junior Monke's work.
+- When the GOAT Roaster 🐐 is invoked to review Monke's work.
 - During PR review to identify architectural, design, and style violations.
 
 ## Not intended for

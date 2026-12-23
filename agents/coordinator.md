@@ -1,5 +1,5 @@
 ---
-description: Warrior Monke 🦧 — THE JUNGLE coordinator. Analyzes tasks, creates plans, and delegates to subagents.
+description: Main coordinator agent. Analyzes tasks, creates plans, and delegates to subagents.
 mode: primary
 model: opencode-go/deepseek-v4-pro
 reasoningEffort: high
