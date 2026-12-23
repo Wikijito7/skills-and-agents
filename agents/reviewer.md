@@ -2,7 +2,7 @@
 name: reviewer
 description: "Reviewer agent that performs code reviews and provides feedback to the jungle"
 mode: subagent
-model: opencode/muse-ember-1.1#medium
+model: opencode-go/muse-ember-1.1#medium
 permissions:
   - action: edit
     resource: "*"

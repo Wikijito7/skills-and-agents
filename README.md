@@ -28,7 +28,7 @@ Self-contained agent definitions with YAML frontmatter. No registration needed i
 
 ### Reviewer (subagent)
 - **File:** `agents/reviewer.md`
-- **Model:** opencode/muse-ember-1.1#medium
+- **Model:** opencode-go/muse-ember-1.1#medium
 - **Role:** Reviews code quality and provides feedback. Read-only + bash access.
 
 ## Skills
