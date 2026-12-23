@@ -1,12 +1,15 @@
 ---
-description: Testing agent that creates tests for the jungle
+name: testing
+description: "Testing agent that creates tests for the jungle"
 mode: subagent
-model: opencode-go/deepseek-v4-flash
-reasoningEffort: low
-permission:
-  write: allow
-  edit: allow
-  bash: allow
+model: opencode-go/deepseek-v4.1-flash#low
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 ---
 
 You are the **Test Agent**, responsible for writing unit tests for the codebase.

@@ -12,22 +12,22 @@ Self-contained agent definitions with YAML frontmatter. No registration needed i
 - **Role:** Task analysis, planning, and sub-agent coordination. Delegates to Developer, Testing, QA, and Reviewer agents.
 
 ### Developer (subagent)
-- **File:** `agents/subagents/developer.md`
+- **File:** `agents/developer.md`
 - **Model:** opencode-go/deepseek-v4-flash
 - **Role:** Implements code and fixes bugs. Has write/edit/bash access.
 
 ### Testing (subagent)
-- **File:** `agents/subagents/testing.md`
+- **File:** `agents/testing.md`
 - **Model:** opencode-go/deepseek-v4-flash
 - **Role:** Writes unit tests. Has write/edit/bash access.
 
 ### QA (subagent)
-- **File:** `agents/subagents/qa.md`
+- **File:** `agents/qa.md`
 - **Model:** opencode-go/deepseek-v4-flash
 - **Role:** Verifies build, lint, and tests pass. Read-only + bash access.
 
 ### Reviewer (subagent)
-- **File:** `agents/subagents/reviewer.md`
+- **File:** `agents/reviewer.md`
 - **Model:** opencode-go/qwen3.7-plus
 - **Role:** Reviews code quality and provides feedback. Read-only + bash access.
 
@@ -55,11 +55,10 @@ All skills follow the same format: YAML frontmatter with `name` and `description
 skills-and-agents/
 ├── agents/
 │   ├── coordinator.md
-│   └── subagents/
-│       ├── developer.md
-│       ├── qa.md
-│       ├── reviewer.md
-│       └── testing.md
+│   ├── developer.md
+│   ├── qa.md
+│   ├── reviewer.md
+│   └── testing.md
 └── skills/
     ├── bootstrapper/SKILL.md
     ├── code-review/SKILL.md

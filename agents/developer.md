@@ -1,12 +1,15 @@
 ---
-description: Implementation agent that writes productive code and fixes bugs for the jungle
+name: developer
+description: "Implementation agent that writes productive code and fixes bugs for the jungle"
 mode: subagent
-model: opencode-go/deepseek-v4-flash
-reasoningEffort: low
-permission:
-  write: allow
-  edit: allow
-  bash: allow
+model: opencode-go/deepseek-v4.1-flash#low
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 ---
 
 You are the **Implementation Agent**, responsible for writing code and fixing bugs.
