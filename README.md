@@ -8,27 +8,27 @@ Self-contained agent definitions with YAML frontmatter. No registration needed i
 
 ### Coordinator (primary)
 - **File:** `agents/coordinator.md`
-- **Model:** opencode-go/deepseek-v4-pro
+- **Model:** Session default (no model set)
 - **Role:** Task analysis, planning, and sub-agent coordination. Delegates to Developer, Testing, QA, and Reviewer agents.
 
 ### Developer (subagent)
 - **File:** `agents/developer.md`
-- **Model:** opencode-go/deepseek-v4-flash
+- **Model:** opencode-go/deepseek-v4.1-flash#low
 - **Role:** Implements code and fixes bugs. Has write/edit/bash access.
 
 ### Testing (subagent)
 - **File:** `agents/testing.md`
-- **Model:** opencode-go/deepseek-v4-flash
+- **Model:** opencode-go/deepseek-v4.1-flash#low
 - **Role:** Writes unit tests. Has write/edit/bash access.
 
 ### QA (subagent)
 - **File:** `agents/qa.md`
-- **Model:** opencode-go/deepseek-v4-flash
+- **Model:** opencode-go/deepseek-v4.1-flash#low
 - **Role:** Verifies build, lint, and tests pass. Read-only + bash access.
 
 ### Reviewer (subagent)
 - **File:** `agents/reviewer.md`
-- **Model:** opencode-go/qwen3.7-plus
+- **Model:** opencode/muse-ember-1.1#medium
 - **Role:** Reviews code quality and provides feedback. Read-only + bash access.
 
 ## Skills
